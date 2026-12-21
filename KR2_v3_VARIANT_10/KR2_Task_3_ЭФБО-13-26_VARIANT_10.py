@@ -1,7 +1,3 @@
-# Group: ЭФБО-13-26
-# Student: Фамилия Имя
-
-
 def f(a: bool, b: bool, c: bool) -> bool:
     return (b and c) or (a and not c)
 

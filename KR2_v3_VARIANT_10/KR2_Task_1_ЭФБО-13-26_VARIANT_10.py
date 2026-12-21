@@ -1,5 +1,3 @@
-# Group: ЭФБО-13-26
-# Student: Фамилия Имя
 from math import *
 
 k = 64
